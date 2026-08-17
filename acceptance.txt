@@ -1,0 +1,3 @@
+GIT-005 hosted HTTPS/GCM acceptance
+public-read / authenticated-write / anonymous-readback
+2026-08-17
